@@ -1,7 +1,7 @@
 package com.mornary;
 
-import com.mornary.converter.PositiveIntConverter;
 import com.mornary.configuration.ShortErrorMessageHandler;
+import com.mornary.converter.PositiveIntConverter;
 import com.mornary.service.DecodeService;
 import com.mornary.service.EncodeService;
 import picocli.CommandLine;
@@ -19,7 +19,7 @@ import java.util.concurrent.Callable;
  */
 @Command(
     name = "mornary",
-    version = "Mornary 1.0.0-beta.1",
+    version = "Mornary 1.0.1",
     description = "Generative steganography using Morse code.",
     sortOptions = false,
     sortSynopsis = false,
