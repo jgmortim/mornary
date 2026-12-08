@@ -22,6 +22,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 * lombok from `1.18.44` to `1.18.48`
 * shadow from `8.3.0` to `9.4.1`
 
+### Fixed
+
+* Incorrect version number printout
+
 ## [1.0.0] - 2026-04-20
 
 ### Added
